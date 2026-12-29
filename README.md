@@ -1,4 +1,4 @@
-# git-lab-gavrilov — ветка conflict-demo
+# Лабораторная работа Git — Иван Гаврилов
 # Лабораторная работа Git — Иван Гаврилов
 =======
 # git-lab-gavrilov — ветка conflict-demo
