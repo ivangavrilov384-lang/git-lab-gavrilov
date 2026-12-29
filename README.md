@@ -1,4 +1,8 @@
+# git-lab-gavrilov — ветка conflict-demo
 # Лабораторная работа Git — Иван Гаврилов
+=======
+# git-lab-gavrilov — ветка conflict-demo
+>>>>>>> feature/conflict-demo
 Лабораторная работа по Git и GitHub
 
 Автор: Иван Гаврилов
