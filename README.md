@@ -17,3 +17,7 @@ GitHub Pages: https://ivangavrilov384-lang.github.io/git-lab-gavrilov/
 Лабораторная работа 11 по программированию.
 Реализован скрипт main.py с разбором типовых случаев.
 Запуск: python programming/lab02/main.py.
+## Структура лабораторных работ по программированию
+- `Programming/lab1/` — лабораторная работа 1 (`main.py`, `README.md`)
+- `Programming/lab2/` — лабораторная работа 2 (`main.py`, `README.md`)
+- `Programming/lab3/` — лабораторная работа 3 (`main.py`, `README.md`)
